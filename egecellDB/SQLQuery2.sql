@@ -40,37 +40,37 @@ CREATE TABLE Basvurular (
 GO
 
 INSERT INTO Konular (KonuAdi) VALUES
-('Mobil Paket Baþvurusu'),
-('Fiber Altyapý Sorgulama'),
+('Mobil Paket BaÅŸvurusu'),
+('Fiber AltyapÄ± Sorgulama'),
 ('Kampanya Bilgisi'),
 ('Teknik Destek');
 
 INSERT INTO Paketler (PaketAdi, Kategori, AylikFiyat, Ozellikler) VALUES
-('Ege Genç 15 GB', 'Mobil', 249.00, '1000 DK | 250 SMS | 15 GB'),
+('Ege GenÃ§ 15 GB', 'Mobil', 249.00, '1000 DK | 250 SMS | 15 GB'),
 ('Ege Plus 30 GB', 'Mobil', 349.00, '2000 DK | 500 SMS | 30 GB'),
-('Ege Sýnýrsýz 60 GB', 'Mobil', 499.00, 'Sýnýrsýz DK | 1000 SMS | 60 GB'),
-('100 Mbps Fiber', 'Fiber', 399.00, 'Limitsiz | 20 Mbps Upload | Taahhütsüz'),
+('Ege SÄ±nÄ±rsÄ±z 60 GB', 'Mobil', 499.00, 'SÄ±nÄ±rsÄ±z DK | 1000 SMS | 60 GB'),
+('100 Mbps Fiber', 'Fiber', 399.00, 'Limitsiz | 20 Mbps Upload | TaahhÃ¼tsÃ¼z'),
 ('200 Mbps Fiber', 'Fiber', 479.00, 'Limitsiz | 30 Mbps Upload | Wi-Fi 6 Modem'),
 ('1000 Mbps GigaFiber', 'Fiber', 649.00, 'Limitsiz | 500 Mbps Upload | Wi-Fi 6 Modem');
 
 INSERT INTO Kampanyalar (KampanyaAdi, IndirimOrani, Aciklama) VALUES
-('Ýlk Ay Hediye', 100, 'Online baþvuru yapan yeni fiber abonelerine ilk ay ücretsiz'),
-('Öðrenci Ýndirimi', 20, 'Üniversite öðrencilerine tüm mobil ve ev interneti paketlerinde %20 indirim'),
-('Arkadaþýný Getir', 10, 'Davet ettiðin her arkadaþýn için sana ve arkadaþýna +5 GB hediye');
+('Ä°lk Ay Hediye', 100, 'Online baÅŸvuru yapan yeni fiber abonelerine ilk ay Ã¼cretsiz'),
+('Ã–ÄŸrenci Ä°ndirimi', 20, 'Ãœniversite Ã¶ÄŸrencilerine tÃ¼m mobil ve ev interneti paketlerinde %20 indirim'),
+('ArkadaÅŸÄ±nÄ± Getir', 10, 'Davet ettiÄŸin her arkadaÅŸÄ±n iÃ§in sana ve arkadaÅŸÄ±na +5 GB hediye');
 
 INSERT INTO Basvurular (AdSoyad, Email, KonuID, PaketID, KampanyaID, Mesaj, GonderimTarihi) VALUES
-('Arda Aydýn', 'arda.aydin@gmail.com', 2, 6, 2, 'Baðcýlar bölgesinde 1000 Mbps GigaFiber altyapýsý mevcut mu? Öðrenci indirimiyle geçmek istiyorum.', '2026-12-01 10:15:00'),
-('Ýsmail Esen', 'ismail.esen@gmail.com', 1, 1, 2, 'Ege Genç 15 GB paketine baþvurdum ancak öðrenci indirimi faturaya yansýmamýþ, destek rica ediyorum.', '2026-12-02 14:20:00'),
-('Hüseyin Koç', 'huseyin.koc@gmail.com', 4, 5, NULL, 'Akþam saatlerinde 200 Mbps Fiber hýzým 40 Mbps seviyelerine düþüyor, sürekli kopma yaþýyorum.', '2026-12-03 09:45:00'),
-('Muhammet Yusuf Kumaþoðlu', 'myusuf.kumasoglu@gmail.com', 3, 3, 3, 'Arkadaþýný Getir kampanyasýndan yararlandým fakat +5 GB hediye internet hattýma tanýmlanmadý.', '2026-12-04 16:10:00'),
-('Hüseyin Alaca', 'huseyin.alaca@gmail.com', 3, 4, 1, 'Ýlk Ay Hediye kampanyasý kapsamýnda ücretsiz olmasý gerekirken ilk ay faturasý çýkarýlmýþ, düzeltilmesini istiyorum.', '2026-12-05 11:30:00'),
-('Batuhan Yýlmaz', 'batuhan.yilmaz@gmail.com', 2, 6, NULL, 'Güngören adresimde 1000 Mbps GigaFiber altyapý sorgulamasý ve geçiþ koþullarý hakkýnda bilgi almak istiyorum.', '2026-12-06 18:05:00'),
-('Kaan Demir', 'kaan.demir@gmail.com', 4, 4, 1, '100 Mbps Fiber modem kurulumu için randevu almama raðmen teknik ekip gelmedi, yeni randevu oluþturabilir misiniz?', '2026-12-07 13:50:00'),
-('Kerem Yýldýz', 'kerem.yildiz@gmail.com', 3, 2, 2, 'Ege Plus 30 GB paketinde Öðrenci Ýndirimi þartlarýný ve geçerlilik süresini öðrenmek istiyorum.', '2026-12-08 15:00:00'),
-('Emirhan Çetin', 'emirhan.cetin@gmail.com', 1, 3, 3, 'Ege Sýnýrsýz 60 GB tarifesine geçmek ve Arkadaþýný Getir avantajýný kullanmak istiyorum.', '2026-12-09 10:25:00'),
-('Yusuf Arslan', 'yusuf.arslan@gmail.com', 4, 1, NULL, 'Müþteri hizmetlerine ulaþmakta çok zorlanýyorum, çaðrý merkezinde bekleme süreleri çok uzun.', '2026-12-10 17:40:00'),
-('Mert Özkan', 'mert.ozkan@gmail.com', 1, 2, NULL, 'Ege Plus 30 GB için numara taþýma baþvurusu yaptým ama 3 gündür onay mesajý gelmedi, kontrol edebilir misiniz?', '2026-12-11 12:15:00'),
-('Burak Þahin', 'burak.sahin@gmail.com', 2, 6, 1, 'Ýlk Ay Hediye kampanyasýyla 1000 Mbps GigaFiber baþvurusu yapmak istiyorum, kurulum ücreti alýnýyor mu?', '2026-12-12 16:35:00');
+('Arda AydÄ±n', 'arda.aydin@gmail.com', 2, 6, 2, 'BaÄŸcÄ±lar bÃ¶lgesinde 1000 Mbps GigaFiber altyapÄ±sÄ± mevcut mu? Ã–ÄŸrenci indirimiyle geÃ§mek istiyorum.', '2026-12-01 10:15:00'),
+('Ä°smail Esen', 'ismail.esen@gmail.com', 1, 1, 2, 'Ege GenÃ§ 15 GB paketine baÅŸvurdum ancak Ã¶ÄŸrenci indirimi faturaya yansÄ±mamÄ±ÅŸ, destek rica ediyorum.', '2026-12-02 14:20:00'),
+('HÃ¼seyin KoÃ§', 'huseyin.koc@gmail.com', 4, 5, NULL, 'AkÅŸam saatlerinde 200 Mbps Fiber hÄ±zÄ±m 40 Mbps seviyelerine dÃ¼ÅŸÃ¼yor, sÃ¼rekli kopma yaÅŸÄ±yorum.', '2026-12-03 09:45:00'),
+('Muhammet Yusuf KumaÅŸoÄŸlu', 'myusuf.kumasoglu@gmail.com', 3, 3, 3, 'ArkadaÅŸÄ±nÄ± Getir kampanyasÄ±ndan yararlandÄ±m fakat +5 GB hediye internet hattÄ±ma tanÄ±mlanmadÄ±.', '2026-12-04 16:10:00'),
+('HÃ¼seyin Alaca', 'huseyin.alaca@gmail.com', 3, 4, 1, 'Ä°lk Ay Hediye kampanyasÄ± kapsamÄ±nda Ã¼cretsiz olmasÄ± gerekirken ilk ay faturasÄ± Ã§Ä±karÄ±lmÄ±ÅŸ, dÃ¼zeltilmesini istiyorum.', '2026-12-05 11:30:00'),
+('Batuhan YÄ±lmaz', 'batuhan.yilmaz@gmail.com', 2, 6, NULL, 'GÃ¼ngÃ¶ren adresimde 1000 Mbps GigaFiber altyapÄ± sorgulamasÄ± ve geÃ§iÅŸ koÅŸullarÄ± hakkÄ±nda bilgi almak istiyorum.', '2026-12-06 18:05:00'),
+('Kaan Demir', 'kaan.demir@gmail.com', 4, 4, 1, '100 Mbps Fiber modem kurulumu iÃ§in randevu almama raÄŸmen teknik ekip gelmedi, yeni randevu oluÅŸturabilir misiniz?', '2026-12-07 13:50:00'),
+('Kerem YÄ±ldÄ±z', 'kerem.yildiz@gmail.com', 3, 2, 2, 'Ege Plus 30 GB paketinde Ã–ÄŸrenci Ä°ndirimi ÅŸartlarÄ±nÄ± ve geÃ§erlilik sÃ¼resini Ã¶ÄŸrenmek istiyorum.', '2026-12-08 15:00:00'),
+('Emirhan Ã‡etin', 'emirhan.cetin@gmail.com', 1, 3, 3, 'Ege SÄ±nÄ±rsÄ±z 60 GB tarifesine geÃ§mek ve ArkadaÅŸÄ±nÄ± Getir avantajÄ±nÄ± kullanmak istiyorum.', '2026-12-09 10:25:00'),
+('Yusuf Arslan', 'yusuf.arslan@gmail.com', 4, 1, NULL, 'MÃ¼ÅŸteri hizmetlerine ulaÅŸmakta Ã§ok zorlanÄ±yorum, Ã§aÄŸrÄ± merkezinde bekleme sÃ¼releri Ã§ok uzun.', '2026-12-10 17:40:00'),
+('Mert Ã–zkan', 'mert.ozkan@gmail.com', 1, 2, NULL, 'Ege Plus 30 GB iÃ§in numara taÅŸÄ±ma baÅŸvurusu yaptÄ±m ama 3 gÃ¼ndÃ¼r onay mesajÄ± gelmedi, kontrol edebilir misiniz?', '2026-12-11 12:15:00'),
+('Burak Åžahin', 'burak.sahin@gmail.com', 2, 6, 1, 'Ä°lk Ay Hediye kampanyasÄ±yla 1000 Mbps GigaFiber baÅŸvurusu yapmak istiyorum, kurulum Ã¼creti alÄ±nÄ±yor mu?', '2026-12-12 16:35:00');
 GO
 
 SELECT PaketAdi, Kategori, AylikFiyat
@@ -78,7 +78,7 @@ FROM Paketler
 WHERE Kategori = 'Fiber' AND AylikFiyat > 350;
 
 SELECT B.AdSoyad, K.KonuAdi,
-       ISNULL(P.PaketAdi, 'Seçilmedi') AS SecilenPaket,
+       ISNULL(P.PaketAdi, 'SeÃ§ilmedi') AS SecilenPaket,
        ISNULL(KM.KampanyaAdi, 'Yok') AS SecilenKampanya,
        B.GonderimTarihi
 FROM Basvurular B
@@ -96,7 +96,7 @@ SELECT PaketAdi, AylikFiyat
 FROM Paketler
 WHERE AylikFiyat > (SELECT AVG(AylikFiyat) FROM Paketler);
 
-UPDATE Paketler SET AylikFiyat = 269.00 WHERE PaketAdi = 'Ege Genç 15 GB';
+UPDATE Paketler SET AylikFiyat = 269.00 WHERE PaketAdi = 'Ege GenÃ§ 15 GB';
 DELETE FROM Basvurular WHERE Email = 'mert.ozkan@gmail.com';
 
 SELECT CONCAT(UPPER(AdSoyad), ' - ', Email) AS BasvuruSahibi,
